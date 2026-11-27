@@ -46,8 +46,9 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 </p>
 
     </td>
+
     <td width="40%" align="center" valign="middle">
-      <img src="about.jpg" width="100%" alt="About Me illustration"/>
+      <img src="./about.jpg" width="100%" alt="About Me illustration"/>
     </td>
   </tr>
 </table>
@@ -58,11 +59,11 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 
 <p align="center">
   <a href="https://github.com/amr-alaseel">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" alt="GitHub"/>
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" alt="GitHub"/>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/amr-al-aseel-693910397/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="38" alt="LinkedIn"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="40" alt="LinkedIn"/>
   </a>
 </p>
 
