@@ -54,7 +54,14 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 <h3 align="center">Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,java" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java" />
+</p>
+
+<h3 align="center">Databases</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server"/>
 </p>
 
 <h3 align="center">Frameworks & Libraries</h3>
@@ -64,14 +71,12 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" width="48" alt="NumPy"/>
 </p>
 
-
-<h3 align="center">Tools & Technologies</h3>
+<h3 align="center">Tools & Design</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,anaconda" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,anaconda,figma" />
 </p>
 
 <hr/>
-
 
 
