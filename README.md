@@ -47,20 +47,19 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 <hr/>
 
 
-
-
 <hr/>
 
 <h2 align="center">🤝 Connect</h2>
 
 <p align="center">
   <a href="https://github.com/amr-alaseel">
-    <img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/github.svg" width="38" alt="GitHub"/>
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/amr-al-aseel-693910397/">
-    <img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/linkedin.svg" width="38" alt="LinkedIn"/>
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" alt="LinkedIn"/>
   </a>
 </p>
 
 <hr/>
+
