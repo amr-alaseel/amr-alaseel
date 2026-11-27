@@ -47,7 +47,6 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 <hr/>
 
 
-
 <hr/>
 
 <h2 align="center">🛠️ Tech Stack</h2>
@@ -57,6 +56,7 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
   <img src="https://cdn.simpleicons.org/numpy/013243" width="48" height="48" alt="NumPy"/>
   <img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48" alt="Jupyter"/>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,git,vscode,anaconda,figma,postman,arduino,raspberrypi" />
+  <img src="https://cdn.simpleicons.org/espressif/E7352C" width="48" height="48" alt="Espressif"/>
 </p>
 
 <hr/>
