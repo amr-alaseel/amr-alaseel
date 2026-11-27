@@ -49,17 +49,27 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 
 <hr/>
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<h3 align="center">Programming Languages</h3>
 
 <p align="center">
-  <a href="https://github.com/amr-alaseel">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/amr-al-aseel-693910397/">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="48" alt="LinkedIn"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,java" />
+</p>
+
+<h3 align="center">Frameworks & Libraries</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,numpy,sklearn" />
+</p>
+
+<h3 align="center">Tools & Technologies</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,anaconda" />
 </p>
 
 <hr/>
+
+
 
