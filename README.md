@@ -60,8 +60,10 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 <h3 align="center">Frameworks & Libraries</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,numpy,sklearn" />
+  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,sklearn" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" width="48" alt="NumPy"/>
 </p>
+
 
 <h3 align="center">Tools & Technologies</h3>
 
