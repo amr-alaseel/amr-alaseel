@@ -46,49 +46,13 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 
 <hr/>
 
-
 <hr/>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-<h3 align="center">Programming Languages</h3>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java" />
-</p>
-
-<h3 align="center">Databases</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
-</p>
-
-<h3 align="center">Frameworks & Libraries</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,sklearn,pytorch,tensorflow" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java,react,tailwind,bootstrap,sklearn,pytorch,tensorflow,jupyter,mysql,postgres,git,vscode,anaconda,figma,postman,arduino,raspberrypi" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" width="48" alt="NumPy"/>
 </p>
 
-<h3 align="center">Data Science</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=jupyter" />
-</p>
-
-<h3 align="center">Embedded Systems</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
-</p>
-
-<h3 align="center">Tools & Design</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,vscode,anaconda,figma,postman" />
-</p>
-
 <hr/>
-
-
-
