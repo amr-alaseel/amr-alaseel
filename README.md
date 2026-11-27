@@ -1,6 +1,9 @@
+
 <div align="center">
-  <img src="banner.jpg" width="100%" alt="Amr AL-Aseel"/>
+  <img src="banner.jpg" width="100%" alt="Amr AL-Aseel Banner"/>
 </div>
+
+<br/>
 
 <div align="center">
 
@@ -16,8 +19,6 @@
 </div>
 
 <br/>
-
-<hr/>
 
 <hr/>
 
@@ -38,16 +39,12 @@ My interests also include Software Engineering, Data Science, automation, and th
 I'm always eager to learn, experiment with new technologies, and turn ideas into practical engineering solutions.
 
 </td>
+
 <td width="40%" align="center" valign="middle">
-<img src="about.jpg" width="100%" alt="About Me illustration"/>
+  <img src="about.jpg" width="100%" alt="About Me illustration"/>
 </td>
 </tr>
 </table>
-
-<hr/>
-
-<hr/>
-
 
 <hr/>
 
@@ -55,17 +52,16 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 
 <p align="center">
   <a href="https://github.com/amr-alaseel">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="45" alt="GitHub"/>
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" alt="GitHub"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/amr-al-aseel-693910397/">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="45" alt="LinkedIn"/>
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" alt="Email"/>
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" alt="Email"/>
   </a>
 </p>
 
 <hr/>
-
