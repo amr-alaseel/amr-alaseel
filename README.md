@@ -57,11 +57,12 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
   <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java" />
 </p>
 
+
 <h3 align="center">Databases</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgres" />
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server"/>
+  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" width="48" height="48" alt="Microsoft SQL Server"/>
 </p>
 
 <h3 align="center">Frameworks & Libraries</h3>
@@ -74,9 +75,8 @@ I'm always eager to learn, experiment with new technologies, and turn ideas into
 <h3 align="center">Tools & Design</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,anaconda,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,figma" />
 </p>
-
 <hr/>
 
 
