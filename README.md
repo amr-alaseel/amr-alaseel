@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
   <img src="./banner.jpg" width="100%" alt="Amr AL-Aseel — AI Engineer" />
 </div>
 
@@ -8,17 +9,19 @@
 
 <table>
   <tr>
-    <td width="68%" valign="middle">
-
-I'm **Amr AL-Aseel**, a fifth-year Informatics Engineering student specializing in **Artificial Intelligence** at Arab International University.
-
-I'm passionate about AI, Machine Learning, Deep Learning, and Neural Networks, with a strong interest in Software Development, Embedded Systems, IoT, and Robotics.
-
-I enjoy exploring new technologies, solving challenging problems, and building practical projects that turn intelligent ideas into real-world solutions.
-
+    <td width="70%" valign="middle">
+      <p>
+        I'm <strong>Amr AL-Aseel</strong>, a fifth-year Informatics Engineering student specializing in <strong>Artificial Intelligence</strong> at Arab International University.
+      </p>
+      <p>
+        I'm passionate about AI, Machine Learning, Deep Learning, and Neural Networks, with a strong interest in Software Development, Embedded Systems, IoT, and Robotics.
+      </p>
+      <p>
+        I enjoy exploring new technologies, solving challenging problems, and building practical projects that turn intelligent ideas into real-world solutions.
+      </p>
     </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="./about.jpg" width="160" alt="About Me" />
+    <td width="30%" align="center" valign="middle">
+      <img src="./about.jpg" width="180" alt="About Me" />
     </td>
   </tr>
 </table>
