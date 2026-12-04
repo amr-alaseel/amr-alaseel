@@ -1,6 +1,5 @@
-
 <div align="center">
-  <img src="./banner.jpg" width="100%" alt="Amr AL-Aseel — AI Engineer" />
+  <img src="banner.jpg" width="100%" alt="Amr AL-Aseel — AI Engineer" />
 </div>
 
 <br/>
@@ -21,7 +20,7 @@
       </p>
     </td>
     <td width="30%" align="center" valign="middle">
-      <img src="./about.jpg" width="180" alt="About Me" />
+      <img src="about.jpg" width="180" alt="About Me" />
     </td>
   </tr>
 </table>
